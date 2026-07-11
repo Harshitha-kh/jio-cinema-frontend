@@ -1,36 +1,162 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🎬 JioCinema Clone
 
-## Getting Started
+A full-stack JioCinema-inspired streaming platform built using **Next.js**, **Node.js**, **Express.js**, **MongoDB Atlas**, and **TMDB API**.
 
-First, run the development server:
+## 🌐 Live Demo
+
+### Frontend
+https://jio-cinema-frontend.vercel.app/
+
+### Backend API
+https://jio-cinema-backend-yqzx.onrender.com/
+
+---
+
+# ✨ Features
+
+- 🔐 User Authentication
+- 🎥 Browse Trending Movies
+- 📺 Browse TV Shows
+- ❤️ Wishlist Management
+- 🔍 Search Movies & TV Shows
+- 🎞️ Movie Details
+- 📱 Responsive Design
+- 🌙 Modern UI
+- ☁️ MongoDB Atlas Database
+- 🎬 TMDB API Integration
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- Next.js
+- React.js
+- Tailwind CSS
+- Axios
+- Redux Toolkit
+
+## Backend
+
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- JWT Authentication
+- Helmet
+- Cookie Parser
+- CORS
+
+## APIs
+
+- TMDB API
+
+## Deployment
+
+- Vercel
+- Render
+- MongoDB Atlas
+
+---
+
+# 📂 Project Structure
+
+```
+Frontend
+│
+├── app
+├── components
+├── redux
+├── providers
+└── public
+
+Backend
+│
+├── controller
+├── router
+├── model
+├── services
+└── utility
+```
+
+---
+
+# 🚀 Installation
+
+Clone the repositories
+
+```bash
+git clone https://github.com/Harshitha-kh/jio-cinema-frontend.git
+git clone https://github.com/Harshitha-kh/jio-cinema-backend.git
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run Frontend
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Run Backend
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+---
 
-## Learn More
+# 🔑 Environment Variables
 
-To learn more about Next.js, take a look at the following resources:
+Frontend
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+NEXT_PUBLIC_API_BASE_URL=YOUR_BACKEND_URL/api
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+Backend
 
-## Deploy on Vercel
+```
+MONGO_URI=
+JWT_SECRET=
+TMDB_API_KEY=
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+# 📸 Screenshots
+
+(Add screenshots here)
+
+---
+
+# ⚠️ Note
+
+The **Jio+ Premium Streaming** interface is included for demonstration purposes.
+
+Premium video streaming and payment processing are disabled in the deployed version.
+
+---
+
+# 🔮 Future Improvements
+
+- Razorpay Payment Integration
+- Premium Subscription
+- Continue Watching
+- User Profiles
+- Recommendations
+- Admin Dashboard
+
+---
+
+# 👩‍💻 Author
+
+**Harshitha Kuchana**
+
+GitHub:
+https://github.com/Harshitha-kh
